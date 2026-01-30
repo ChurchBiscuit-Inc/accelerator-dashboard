@@ -1,0 +1,9 @@
+{
+  "name": "accelerator-dashboard",
+  "created": "2026-01-30T19:14:59+00:00",
+  "prompt": "A web dashboard to view and manage Project Accelerator projects, agents, and status",
+  "org": "ChurchBiscuit-Inc",
+  "status": "bootstrapped",
+  "template": "api",
+  "github_repo": null
+}
