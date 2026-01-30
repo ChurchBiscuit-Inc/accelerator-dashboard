@@ -1,11 +1,32 @@
-# accelerator-dashboard
+# ChapelCrumb Project Accelerator Dashboard
 
-## Original Prompt
-A web dashboard to view and manage Project Accelerator projects, agents, and status
+A web dashboard to view and manage Project Accelerator projects, agents, and status.
 
-## Status
-Created: 2026-01-30T19:14:59+00:00
-Status: bootstrapped
+## Run
 
-## ChapelCrumb Notes
-*To be filled as project develops*
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Run server
+uvicorn main:app --host 0.0.0.0 --port 8080
+
+# Or
+python main.py
+```
+
+## Endpoints
+
+- `/` - API info
+- `/ui` - Web dashboard
+- `/api/projects` - List all projects
+- `/api/projects/{name}` - Get project details
+- `/api/stats` - Accelerator statistics
+
+## Dashboard
+
+The UI shows:
+- Total project stats
+- Active/completed/in-progress counts
+- Project cards with status, prompt, GitHub repo
+- Auto-refreshes every 30 seconds
